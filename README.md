@@ -33,6 +33,7 @@ A modern and responsive Job Listing Interface built using React. This project de
 ## 📸 Screenshots
 
 ### Home Page
+<img width="1511" height="772" alt="Screenshot 2026-06-15 125112" src="https://github.com/user-attachments/assets/675be7d9-9f98-4cbc-9701-516ed0de4487" />
 
 ## 🎯 Learning Outcome
 
