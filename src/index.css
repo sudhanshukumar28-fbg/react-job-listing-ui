@@ -1,0 +1,112 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'helvetica neue';
+}
+body {
+    height: 100%;
+    width: 100%;
+}
+
+.parent{
+  height: 100%;
+  width: 100%;
+  padding: 20px;
+  gap: 20px;
+  background-color: black;
+  display: flex;
+  flex-wrap: wrap;
+}
+.Card{
+  height: 330px;
+  width: 280px;
+  padding: 30px;
+  background-color: #fff;
+  border-radius: 30px;
+  background-color: rgb(236, 240, 240);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: 0.3s;
+}
+
+.Card:hover{
+  transform:translateY(-5px);
+}
+.Card img{
+  height: 50px;
+  width: 50px;
+  border: 1px solid #dadada;
+  border-radius: 50%;
+  padding: 3px;
+  object-fit: cover;
+}
+.top{
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 20px;
+  justify-content: space-between;
+}
+
+.top button{
+  border-color: #dadada;
+  border-radius: 5px;
+  padding: 4px 6px;
+}
+.top button:hover{
+  border-color: #4f46e5;
+  color: #4f46e5;
+}
+.center .tag{
+  margin-top: 5px;
+  display: flex;
+  gap:10px;
+}
+
+.center .tag h4{
+  padding: 3px 6px;
+  background-color: #e4e4e4;
+  font-weight: 400;
+  border-radius: 5px;
+}
+.center h2{
+  font-weight: 700;
+  font-size: 20px;
+}
+.center h3{
+  font-size: 18px;
+  font-weight: 500;
+}
+.center h3 span{
+  padding: 2px;
+  font-size: 12px;
+  font-weight: 400;
+  color: #aeaeae;
+}
+
+.bottom{
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+}
+
+.bottom h3{
+font-size: 17px;
+}
+
+.bottom button{
+  color: white;
+  font-size: 12px;
+  background-color: rgb(18, 18, 18);
+  padding: 8px 16px;
+  margin-top: 10px;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+.bottom button:hover{
+  color: black;
+  background-color: white;
+  cursor: pointer;
+}
